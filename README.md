@@ -1,5 +1,8 @@
 # Manufacturing_Analysis_Project | Data Analytics Project
 
+<img width="1331" height="743" alt="Screenshot 2026-09-15 081929" src="https://github.com/user-attachments/assets/0cff53d6-bdea-4047-8da5-b07aa2564274" />
+
+
 ## Overview
 
 This project focuses on analyzing manufacturing operations data to identify production trends, rejection rates, department performance, and buyer-wise manufacturing insights.
